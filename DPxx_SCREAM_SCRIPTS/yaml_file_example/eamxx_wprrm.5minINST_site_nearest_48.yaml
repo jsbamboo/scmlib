@@ -1,0 +1,136 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.5minI.site_nearest_48.h
+#iotype: pnetcdf
+Averaging Type: Instant
+Max Snapshots Per File: 8640 #30d x 24h x 12 (5min)
+horiz_remap_file: /p/lustre1/zhang73/E3SM_simulations/100m/post/_48/save.RRMicol-ISD_box0.2_1site_all_avg_ocn_land.WPRRM_19730101-20241231.WP10ne32x32v1.nearest.5.nc
+Fields:
+  #Dynamics:
+  #  Field Names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  Physics PG2:
+    Field Names:
+    - ps
+    - pseudo_density
+    - omega
+    - p_int
+    - p_mid
+    - z_mid
+    - horiz_winds
+    - cldfrac_liq
+    - eddy_diff_mom
+    - sgs_buoy_flux
+    - tke
+    - pbl_height
+    - cldfrac_ice_for_analysis
+    - cldfrac_tot_for_analysis
+    - bm
+    - nc
+    - ni
+    - nr
+    - qi
+    - qm
+    - qr
+    - eff_radius_qc
+    - eff_radius_qi
+    - eff_radius_qr
+    - precip_ice_surf_mass
+    - precip_liq_surf_mass
+    - rainfrac
+    - qc
+    - qv
+    - T_mid
+    - sfc_alb_dir_vis
+    - LW_flux_dn
+    - LW_flux_up
+    - SW_flux_dn
+    - SW_flux_up
+    - sfc_flux_lw_dn
+    - sfc_flux_sw_net
+    - cldtot
+    - cldlow
+    - cldmed
+    - cldhgh
+    - surf_evap
+    - surf_sens_flux
+    - PotentialTemperature
+    - landfrac
+    - ocnfrac
+    - VapWaterPath
+    - IceWaterPath
+    - LiqWaterPath
+    - RainWaterPath
+    - LongwaveCloudForcing
+    - ShortwaveCloudForcing
+    - SW_flux_up_at_model_top
+    - SW_flux_dn_at_model_top
+    - LW_flux_up_at_model_top
+    - SW_clrsky_flux_up_at_model_top
+    - LW_clrsky_flux_up_at_model_top
+    - SW_flux_dn_at_model_bot
+    - SW_clrsky_flux_dn_at_model_bot
+    - SW_flux_up_at_model_bot
+    - SW_clrsky_flux_up_at_model_bot
+    - LW_flux_dn_at_model_bot
+    - LW_clrsky_flux_dn_at_model_bot
+    - LW_flux_up_at_model_bot 
+    - shoc_T_mid_tend
+    - p3_T_mid_tend
+    - rrtmgp_T_mid_tend
+    - shoc_qv_tend
+    - p3_qv_tend
+    - homme_T_mid_tend
+    - homme_qv_tend
+    - surf_radiative_T
+    - precip_total_tend
+    - diag_equiv_reflectivity
+    # COSP
+    - isccp_ctptau
+    - modis_ctptau
+    - misr_cthtau
+    - cosp_sunlit
+    - isccp_cldtot
+    - dtau067
+    - dtau105
+    - isccp_meanptop
+    #- vapor_flux
+    #- water_flux
+    #- ice_flux
+    #- heat_flux
+    - micro_liq_ice_exchange
+    - micro_vap_liq_exchange
+    - micro_vap_ice_exchange
+    - P3_qr2qv_evap
+    - P3_qi2qv_sublim
+    - P3_qc2qr_accret
+    - P3_qc2qr_autoconv
+    - P3_qv2qi_vapdep
+    - P3_qc2qi_berg
+    - P3_qc2qr_ice_shed
+    - P3_qc2qi_collect
+    - P3_qr2qi_collect
+    - P3_qc2qi_hetero_freeze
+    - P3_qr2qi_immers_freeze
+    - P3_qi2qr_melt
+    - P3_qmr2qr_melt
+    - P3_qmr2qv_sublim
+    - P3_qr_sed
+    - P3_qc_sed
+    - P3_qi_sed
+    - P3_qc2qi_homfrz
+    - P3_qr2qi_homfrz
+    - shoc_cond
+    - shoc_evap
+    # Mass flux
+    - mass_flux_up
+    - mass_flux_dn
+output_control:
+  Frequency: 5
+  frequency_units: nmins
+#  MPI Ranks in Filename: false
+#Restart:
+#  force_new_file: true

@@ -1,0 +1,50 @@
+%YAML 1.1
+---
+filename_prefix: dpxx.1hI.pg2_anim.h
+#iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 864000
+#file_max_storage_type: one_month
+fields:
+  physics_pg2:
+    field_names:
+    # HOMME
+    - ps
+    # SHOC
+    #- pbl_height
+    # CLD
+    # P3
+    #- precip_liq_surf_mass_flux
+    #- precip_ice_surf_mass_flux
+    - precip_total_surf_mass_flux
+    # SHOC + HOMME
+    # SHOC + P3
+    # SHOC + P3 + RRTMGP + HOMME
+    # RRTMGP
+    - ShortwaveCloudForcing
+    - LongwaveCloudForcing
+    - LiqWaterPath
+    - IceWaterPath
+    - RainWaterPath
+    - RimeWaterPath
+    - VapWaterPath
+    - LW_flux_up_at_model_top
+    # diag
+    - surface_upward_latent_heat_flux
+    # coupler
+    #- T_2m
+    #- qv_2m
+    - wind_speed_10m
+    - surf_mom_flux
+    - surf_sens_flux
+    # Process rates
+    # Select level output
+    - omega_at_500hPa
+    - RelativeHumidity_at_700hPa
+    # ADD SHOC DIAGS (must set ./atmchange extra_shoc_diags=true)
+output_control:
+  frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

@@ -1,0 +1,41 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.5minI.site_box0.1_wgtall_p3vertsumdp.h
+iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 8640
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre1/zhang73/E3SM_simulations/100m/post/save.RRMicol-ISD_box0.1_1site_all_avg_ocn_land.WPRRM_19730101-20241231.WP10ne32x32v1.box_weighted.5.nc
+fields:
+  physics_pg2:
+    field_names:
+    - micro_liq_ice_exchange_vert_sum_dp_weighted
+    - micro_vap_liq_exchange_vert_sum_dp_weighted
+    - micro_vap_ice_exchange_vert_sum_dp_weighted
+    - qr2qv_evap_vert_sum_dp_weighted
+    - qi2qv_sublim_vert_sum_dp_weighted
+    - qc2qr_accret_vert_sum_dp_weighted
+    - qc2qr_autoconv_vert_sum_dp_weighted
+    - qv2qi_vapdep_vert_sum_dp_weighted
+    - qc2qi_berg_vert_sum_dp_weighted
+    - qc2qr_ice_shed_vert_sum_dp_weighted
+    - qc2qi_collect_vert_sum_dp_weighted
+    - qr2qi_collect_vert_sum_dp_weighted
+    - qc2qi_hetero_freeze_vert_sum_dp_weighted
+    - qr2qi_immers_freeze_vert_sum_dp_weighted
+    - qi2qr_melt_vert_sum_dp_weighted
+    - qmr2qr_melt_vert_sum_dp_weighted
+    - qmr2qv_sublim_vert_sum_dp_weighted
+    - qr_sed_vert_sum_dp_weighted
+    - qc_sed_vert_sum_dp_weighted
+    - qi_sed_vert_sum_dp_weighted
+    - qc2qi_homfrz_vert_sum_dp_weighted
+    - qr2qi_homfrz_vert_sum_dp_weighted
+    - shoc_cond_vert_sum_dp_weighted
+    - shoc_evap_vert_sum_dp_weighted
+output_control:
+  frequency: 5
+  frequency_units: nmins
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

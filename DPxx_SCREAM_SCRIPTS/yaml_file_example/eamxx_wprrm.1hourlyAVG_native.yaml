@@ -1,0 +1,36 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1hA.pg2.h
+#iotype: pnetcdf
+Averaging Type: Average
+Max Snapshots Per File: 8640 #30d x 24h x 12 (5min)
+Fields:
+  Physics PG2:
+    Field Names:
+    #(zhang73) CF eval, not required for now
+    - RelativeHumidity_at_2m_above_surface 
+    - qv_2m
+    - surf_radiative_T
+    - SW_flux_dn_at_model_bot
+    - ps
+    - U_at_10m_above_surface
+    - V_at_10m_above_surface
+    - U_at_90m_above_surface
+    - V_at_90m_above_surface
+    - T_2m
+    - sfc_flux_dir_nir
+    - sfc_flux_dir_vis
+    - sfc_flux_dif_nir
+    - sfc_flux_dif_vis
+    - sfc_flux_sw_net
+    - sfc_flux_lw_dn
+    - snow_depth_land
+    - LW_flux_up_at_model_top
+    - precip_liq_surf_mass_flux
+    - precip_ice_surf_mass_flux
+output_control:
+  Frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+#Restart:
+#  force_new_file: true

@@ -1,0 +1,41 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.6hI.ne30.h
+#iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 120
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP10ne32x32v1/map_WP10ne32x32v1pg2_to_ne30pg2.TRaave.20250430.nc
+fields:
+  physics_pg2:
+    field_names:
+    # 3D fields on model levels
+    - T_mid
+    - qv
+    - RelativeHumidity
+    - U
+    - V
+    - omega
+    - qc
+    - nc
+    - qr
+    - qi
+    - tke
+    - o3_volume_mix_ratio
+    - pseudo_density
+    # 2D fields
+    - VapWaterPath
+    - LiqWaterPath
+    - IceWaterPath
+    - surf_radiative_T
+    - ps
+    - qv_2m
+    - T_2m
+    - ocnfrac
+    - landfrac
+output_control:
+  frequency: 6
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

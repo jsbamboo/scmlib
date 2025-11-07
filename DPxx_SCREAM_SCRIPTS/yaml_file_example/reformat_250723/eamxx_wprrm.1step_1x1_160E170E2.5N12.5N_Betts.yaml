@@ -1,0 +1,82 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1step.1x1_160E170E2.5N12.5N_Betts.h
+#iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 25920
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP10ne32x32v1/map_WP10ne32x32v1pg2_to_1x1_2.5N12.5N160E170E.nco.20250723.nc
+fields:
+  #Dynamics:
+  #  field_names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  physics_pg2:
+    field_names:
+    - ps
+    - z_mid
+    - shoc_T_mid_tend
+    - p3_T_mid_tend
+    - rrtmgp_T_mid_tend
+    - shoc_qv_tend
+    - p3_qv_tend
+    - homme_T_mid_tend
+    - homme_qv_tend
+    - shoc_T_mid_tend_vert_sum_dp_weighted
+    - p3_T_mid_tend_vert_sum_dp_weighted
+    - rrtmgp_T_mid_tend_vert_sum_dp_weighted
+    - shoc_qv_tend_vert_sum_dp_weighted
+    - p3_qv_tend_vert_sum_dp_weighted
+    - homme_T_mid_tend_vert_sum_dp_weighted
+    - homme_qv_tend_vert_sum_dp_weighted
+    - cldfrac_tot_for_analysis
+    - omega_where_omega_le_-10
+    - count_where_omega_le_-10
+    - omega_where_omega_gt_-10
+    - count_where_omega_gt_-10
+    - U_where_omega_le_-10_times_qv_zvert_derivative_where_omega_le_-10
+    - V_where_omega_le_-10_times_qv_zvert_derivative_where_omega_le_-10
+    - qv_zvert_derivative_where_omega_le_-10
+    - omega_where_omega_le_-10_times_qv_zvert_derivative_where_omega_le_-10
+    - omega_where_omega_le_-2.5
+    - count_where_omega_le_-2.5
+    - omega_where_omega_gt_-2.5
+    - count_where_omega_gt_-2.5
+    - U_where_omega_le_-2.5_times_qv_zvert_derivative_where_omega_le_-2.5
+    - V_where_omega_le_-2.5_times_qv_zvert_derivative_where_omega_le_-2.5
+    - qv_zvert_derivative_where_omega_le_-2.5
+    - omega_where_omega_le_-2.5_times_qv_zvert_derivative_where_omega_le_-2.5
+    - omega_where_omega_le_-1
+    - count_where_omega_le_-1
+    - omega_where_omega_gt_-1
+    - count_where_omega_gt_-1
+    - U_where_omega_le_-1_times_qv_zvert_derivative_where_omega_le_-1
+    - V_where_omega_le_-1_times_qv_zvert_derivative_where_omega_le_-1
+    - qv_zvert_derivative_where_omega_le_-1
+    - omega_where_omega_le_-1_times_qv_zvert_derivative_where_omega_le_-1
+    - omega_where_omega_le_-0.7
+    - count_where_omega_le_-0.7
+    - omega_where_omega_gt_-0.7
+    - count_where_omega_gt_-0.7
+    - U_where_omega_le_-0.7_times_qv_zvert_derivative_where_omega_le_-0.7
+    - V_where_omega_le_-0.7_times_qv_zvert_derivative_where_omega_le_-0.7
+    - qv_zvert_derivative_where_omega_le_-0.7
+    - omega_where_omega_le_-0.7_times_qv_zvert_derivative_where_omega_le_-0.7
+    - omega_where_omega_le_-0.1
+    - count_where_omega_le_-0.1
+    - omega_where_omega_gt_-0.1
+    - count_where_omega_gt_-0.1
+    - U_where_omega_le_-0.1_times_qv_zvert_derivative_where_omega_le_-0.1
+    - V_where_omega_le_-0.1_times_qv_zvert_derivative_where_omega_le_-0.1
+    - qv_zvert_derivative_where_omega_le_-0.1
+    - omega_where_omega_le_-0.1_times_qv_zvert_derivative_where_omega_le_-0.1
+
+
+output_control:
+  frequency: 1
+  frequency_units: nsteps
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

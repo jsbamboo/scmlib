@@ -1,0 +1,108 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1hI.1x1_160E170E2.5N12.5N_Betts.h
+#iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 8640
+#max_snapshots_per_file: 864000
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP10ne32x32v1/map_WP10ne32x32v1pg2_to_1x1_2.5N12.5N160E170E.nco.20250723.nc
+fields:
+  #Dynamics:
+  #  field_names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  physics_pg2:
+    field_names:
+    - ps
+    - precip_liq_surf_mass_flux
+    - precip_ice_surf_mass_flux
+    - precip_total_surf_mass_flux
+    - surface_upward_latent_heat_flux
+    - surf_sens_flux
+    - surf_evap
+    - SW_flux_up_at_model_top
+    - SW_flux_dn_at_model_top
+    - LW_flux_up_at_model_top
+    - SW_flux_dn_at_model_bot
+    - SW_flux_up_at_model_bot
+    - LW_flux_dn_at_model_bot
+    - LW_flux_up_at_model_bot
+    - z_mid
+    - p_int
+    - p_mid
+    - T_mid
+    - RelativeHumidity
+    - qv2qi_vapdep
+    - qr2qv_evap
+    - qmr2qv_sublim
+    - wqw_sec
+    - shoc_cond
+    - shoc_evap
+    - rad_heating_pdel
+    - qv2qi_vapdep_vert_sum_dp_weighted
+    - qr2qv_evap_vert_sum_dp_weighted
+    - qmr2qv_sublim_vert_sum_dp_weighted
+    - shoc_cond_vert_sum_dp_weighted
+    - shoc_evap_vert_sum_dp_weighted
+    - rad_heating_pdel_vert_sum_dp_weighted
+    - shoc_T_mid_tend
+    - p3_T_mid_tend
+    - rrtmgp_T_mid_tend
+    - shoc_qv_tend
+    - p3_qv_tend
+    - homme_T_mid_tend
+    - homme_qv_tend
+    - shoc_T_mid_tend_vert_sum_dp_weighted
+    - p3_T_mid_tend_vert_sum_dp_weighted
+    - rrtmgp_T_mid_tend_vert_sum_dp_weighted
+    - shoc_qv_tend_vert_sum_dp_weighted
+    - p3_qv_tend_vert_sum_dp_weighted
+    - homme_T_mid_tend_vert_sum_dp_weighted
+    - homme_qv_tend_vert_sum_dp_weighted
+    - cldfrac_tot_for_analysis
+    - omega_where_omega_le_-10
+    - count_where_omega_le_-10
+    - omega_where_omega_gt_-10
+    - count_where_omega_gt_-10
+    - RelativeHumidity_where_omega_le_-10
+    - RelativeHumidity_where_omega_gt_-10
+    - qv_zvert_derivative_where_omega_le_-10
+    - omega_where_omega_le_-2.5
+    - count_where_omega_le_-2.5
+    - omega_where_omega_gt_-2.5
+    - count_where_omega_gt_-2.5
+    - RelativeHumidity_where_omega_le_-2.5
+    - RelativeHumidity_where_omega_gt_-2.5
+    - qv_zvert_derivative_where_omega_le_-2.5
+    - omega_where_omega_le_-1
+    - count_where_omega_le_-1
+    - omega_where_omega_gt_-1
+    - count_where_omega_gt_-1
+    - RelativeHumidity_where_omega_le_-1
+    - RelativeHumidity_where_omega_gt_-1
+    - qv_zvert_derivative_where_omega_le_-1
+    - omega_where_omega_le_-0.7
+    - count_where_omega_le_-0.7
+    - omega_where_omega_gt_-0.7
+    - count_where_omega_gt_-0.7
+    - RelativeHumidity_where_omega_le_-0.7
+    - RelativeHumidity_where_omega_gt_-0.7
+    - qv_zvert_derivative_where_omega_le_-0.7
+    - omega_where_omega_le_-0.1
+    - count_where_omega_le_-0.1
+    - omega_where_omega_gt_-0.1
+    - count_where_omega_gt_-0.1
+    - RelativeHumidity_where_omega_le_-0.1
+    - RelativeHumidity_where_omega_gt_-0.1
+    - qv_zvert_derivative_where_omega_le_-0.1
+
+
+output_control:
+  frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

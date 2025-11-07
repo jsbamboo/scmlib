@@ -1,0 +1,29 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.3hI.pg2.h
+iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 240
+#file_max_storage_type: one_month
+fields:
+  physics_pg2:
+    field_names:
+    # For storm analysis
+    - SeaLevelPressure
+    - wind_speed_10m
+    - z_mid_at_500hPa
+    - z_mid_at_200hPa
+    # For wind turbine study
+    - wind_speed_at_100m_above_surface
+    # For atmospheric rivers
+    - ZonalVapFlux
+    - MeridionalVapFlux
+    # Others
+    - omega_at_500hPa
+    - omega_at_850hPa
+output_control:
+  frequency: 3
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

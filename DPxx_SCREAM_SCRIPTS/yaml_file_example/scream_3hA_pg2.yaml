@@ -1,0 +1,33 @@
+%YAML 1.1
+---
+Averaging Type: Average
+Max Snapshots Per File: 800
+filename_prefix: ${CASE}.scream.3hA
+Fields:
+  Dynamics:
+    Field Names:
+    - ps_dyn
+    - dp3d_dyn
+    - omega_dyn
+    IO Grid Name: Physics GLL
+  Physics PG2:
+    Field Names:
+    - precip_ice_surf_mass
+    - precip_liq_surf_mass
+    - sfc_alb_dir_vis
+    - sfc_flux_lw_dn
+    - sfc_flux_sw_net
+    - surf_evap
+    - surf_sens_flux
+    - LongwaveCloudForcing
+    - ShortwaveCloudForcing
+    - shoc_T_mid_tend
+    - p3_T_mid_tend
+    - rrtmgp_T_mid_tend
+    - shoc_qv_tend
+    - p3_qv_tend
+    - homme_T_mid_tend
+    - homme_qv_tend
+output_control:
+  Frequency: 3
+  frequency_units: nhours

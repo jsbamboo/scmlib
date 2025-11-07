@@ -1,0 +1,32 @@
+%YAML 1.1
+---
+Averaging Type: Average
+Max Snapshots Per File: 744
+filename_prefix: ${CASE}.scream.3hA
+Fields:
+  Physics PG2:
+    Field Names:
+    - ps
+    - T_2m
+    - qv_2m
+    - VapWaterPath
+    - SeaLevelPressure
+    - wind_speed_10m
+    #- pseudo_density
+    - omega
+    #- p_int
+    #- p_mid
+    - horiz_winds
+    - precip_total_surf_mass_flux
+    - qv
+    - T_mid
+    #- shoc_T_mid_tend
+    #- p3_T_mid_tend
+    #- rrtmgp_T_mid_tend
+    #- shoc_qv_tend
+    #- p3_qv_tend
+    #- homme_T_mid_tend
+    #- homme_qv_tend
+output_control:
+  Frequency: 3
+  frequency_units: nhours

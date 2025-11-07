@@ -1,0 +1,13 @@
+%YAML 1.1
+---
+Averaging Type: Instant
+Max Snapshots Per File: 2400
+horiz_remap_file: /p/lustre2/zhang73/grids2/dp_scream/map_dpxx_x50000m_dx3333m_nx15_to_latlon15x15.nc
+filename_prefix: ${CASE}.scream.1hI.remap15x15
+Fields:
+  Physics PG2:
+    Field Names:
+    - VapWaterPath
+output_control:
+  Frequency: 1
+  frequency_units: nhours

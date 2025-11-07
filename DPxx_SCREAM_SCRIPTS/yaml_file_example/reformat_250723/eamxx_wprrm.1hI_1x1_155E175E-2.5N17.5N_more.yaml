@@ -1,0 +1,180 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1hI.1x1_155E175E-2.5N17.5N_more.h
+#iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 8640
+#max_snapshots_per_file: 864000
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP20ne32x32v1/map_WP20ne32x32v1pg2_to_1x1_-2.5N17.5N155E175E.nco.20250902.nc
+fields:
+  physics_pg2:
+    field_names:
+    - landfrac
+    - ocnfrac
+    - z_mid
+    - p_int
+    - p_mid
+    # HOMME
+    - ps
+    - pseudo_density
+    - omega
+    # SHOC
+    - cldfrac_liq
+    - eddy_diff_mom
+    - sgs_buoy_flux
+    - tke
+    - inv_qc_relvar
+    - pbl_height
+    - shoc_cond
+    - shoc_evap
+    # CLD
+    - cldfrac_ice
+    - cldfrac_tot
+    - cldfrac_tot_for_analysis
+    # P3
+    - bm
+    - nc
+    - ni
+    - nr
+    - qi
+    - qm
+    - qr
+    - rainfrac
+    - diag_equiv_reflectivity
+    - T_prev_micro_step
+    - qv_prev_micro_step
+    - eff_radius_qc
+    - eff_radius_qi
+    - eff_radius_qr
+    - micro_liq_ice_exchange
+    - micro_vap_ice_exchange
+    - micro_vap_liq_exchange
+    - precip_liq_surf_mass_flux
+    - precip_ice_surf_mass_flux
+    - precip_total_surf_mass_flux
+    - micro_liq_ice_exchange_vert_sum_dp_weighted
+    - micro_vap_liq_exchange_vert_sum_dp_weighted
+    - micro_vap_ice_exchange_vert_sum_dp_weighted
+    - qr2qv_evap
+    - qi2qv_sublim
+    - qc2qr_accret
+    - qc2qr_autoconv
+    - qv2qi_vapdep
+    - qc2qi_berg
+    - qc2qr_ice_shed
+    - qc2qi_collect
+    - qr2qi_collect
+    - qc2qi_hetero_freeze
+    - qr2qi_immers_freeze
+    - qi2qr_melt
+    - qmr2qr_melt
+    - qmr2qv_sublim
+    - qr_sed
+    - qc_sed
+    - qi_sed
+    - qc2qi_homfrz
+    - qr2qi_homfrz
+    - qr2qv_evap_vert_sum_dp_weighted
+    - qi2qv_sublim_vert_sum_dp_weighted
+    - qc2qr_accret_vert_sum_dp_weighted
+    - qc2qr_autoconv_vert_sum_dp_weighted
+    - qv2qi_vapdep_vert_sum_dp_weighted
+    - qc2qi_berg_vert_sum_dp_weighted
+    - qc2qr_ice_shed_vert_sum_dp_weighted
+    - qc2qi_collect_vert_sum_dp_weighted
+    - qr2qi_collect_vert_sum_dp_weighted
+    - qc2qi_hetero_freeze_vert_sum_dp_weighted
+    - qr2qi_immers_freeze_vert_sum_dp_weighted
+    - qi2qr_melt_vert_sum_dp_weighted
+    - qmr2qr_melt_vert_sum_dp_weighted
+    - qmr2qv_sublim_vert_sum_dp_weighted
+    - qr_sed_vert_sum_dp_weighted
+    - qc_sed_vert_sum_dp_weighted
+    - qi_sed_vert_sum_dp_weighted
+    - qc2qi_homfrz_vert_sum_dp_weighted
+    - qr2qi_homfrz_vert_sum_dp_weighted
+    # SHOC + HOMME
+    - U
+    - V
+    # SHOC + P3
+    - qc
+    - qv
+    # SHOC + P3 + RRTMGP + HOMME
+    - T_mid
+    # RRTMGP
+    - rad_heating_pdel
+    - sfc_flux_lw_dn
+    - sfc_flux_sw_net
+    - ShortwaveCloudForcing
+    - LongwaveCloudForcing
+    - LiqWaterPath
+    - IceWaterPath
+    - RainWaterPath
+    - RimeWaterPath
+    - VapWaterPath
+    - ZonalVapFlux
+    - MeridionalVapFlux
+    - SW_flux_up_at_model_top
+    - SW_flux_dn_at_model_top
+    - LW_flux_up_at_model_top
+    - SW_flux_dn_at_model_bot
+    - SW_flux_up_at_model_bot
+    - LW_flux_dn_at_model_bot
+    - LW_flux_up_at_model_bot
+    - SW_clrsky_flux_up_at_model_top
+    - LW_clrsky_flux_up_at_model_top
+    - SW_clrsky_flux_dn_at_model_bot
+    - SW_clrsky_flux_up_at_model_bot
+    - LW_clrsky_flux_dn_at_model_bot
+    - LW_clrsky_flux_up_at_model_bot
+    - cldtot
+    - cldlow
+    - cldmed
+    - cldhgh
+    # diag
+    - PotentialTemperature
+    - LiqPotentialTemperature
+    - DryStaticEnergy
+    - RelativeHumidity
+    - surface_upward_latent_heat_flux
+    # coupler
+    - surf_radiative_T
+    - T_2m
+    - qv_2m
+    - wind_speed_10m
+    - surf_mom_flux
+    - surf_sens_flux
+    - surf_evap
+    # Process rates
+    - shoc_T_mid_tend
+    - p3_T_mid_tend
+    - rrtmgp_T_mid_tend
+    - shoc_qv_tend
+    - p3_qv_tend
+    - homme_T_mid_tend
+    - homme_qv_tend
+    - precip_total_tend
+    # Select level output
+    - PotentialTemperature_at_700hPa
+    - PotentialTemperature_at_1000hPa
+    - omega_at_500hPa
+    - RelativeHumidity_at_700hPa
+    - T_mid_at_model_bot
+    - SeaLevelPressure
+    # ADD SHOC DIAGS (must set ./atmchange extra_shoc_diags=true)
+    - shoc_mix
+    - wthl_sec
+    - wqw_sec
+    - qw_sec
+    - thl_sec
+    - uw_sec
+    - vw_sec
+    - w3
+    - w_variance
+output_control:
+  frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

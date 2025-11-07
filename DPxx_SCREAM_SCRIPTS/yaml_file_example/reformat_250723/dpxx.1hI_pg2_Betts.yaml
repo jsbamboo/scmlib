@@ -1,0 +1,57 @@
+%YAML 1.1
+---
+filename_prefix: dpxx.1hI.pg2_Betts.h
+iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 864000
+#file_max_storage_type: one_month
+fields:
+  #Dynamics:
+  #  field_names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  physics_pg2:
+    field_names:
+    - omega
+    - omega_where_omega_le_-1
+    - count_where_omega_le_-1
+    - omega_where_omega_gt_-1
+    - count_where_omega_gt_-1
+    - wqw_sec
+    - T_mid
+    - RelativeHumidity
+    - T_mid_where_omega_le_-1
+    - RelativeHumidity_where_omega_le_-1
+    - T_mid_where_omega_gt_-1
+    - RelativeHumidity_where_omega_gt_-1
+    - precip_liq_surf_mass
+    - qv2qi_vapdep_vert_sum_dp_weighted
+    - qr2qv_evap_vert_sum_dp_weighted
+    - qmr2qv_sublim_vert_sum_dp_weighted
+    - shoc_cond_vert_sum_dp_weighted
+    - count_where_omega_le_-1_times_omega_where_omega_le_-1
+    - count_where_omega_gt_-1_times_omega_where_omega_gt_-1
+    - count_where_omega_le_-1_times_omega_where_omega_le_-1_times_qv_where_omega_le_-1
+    - z_mid
+    - ps
+    - omega_where_omega_le_-0.1
+    - count_where_omega_le_-0.1
+    - omega_where_omega_gt_-0.1
+    - count_where_omega_gt_-0.1
+    - T_mid_where_omega_le_-0.1
+    - RelativeHumidity_where_omega_le_-0.1
+    - T_mid_where_omega_gt_-0.1
+    - RelativeHumidity_where_omega_gt_-0.1
+    - count_where_omega_le_-0.1_times_omega_where_omega_le_-0.1
+    - count_where_omega_gt_-0.1_times_omega_where_omega_gt_-0.1
+    - count_where_omega_le_-0.1_times_omega_where_omega_le_-0.1_times_qv_where_omega_le_-0.1
+
+
+output_control:
+  frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

@@ -1,0 +1,32 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1hI.1x1_155E175E-2.5N17.5N_debug.h
+iotype: pnetcdf
+averaging_type: instant
+max_snapshots_per_file: 720
+#file_max_storage_type: one_month
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP20ne32x32v1/map_WP20ne32x32v1pg2_to_1x1_-2.5N17.5N155E175E.nco.20250902.nc
+fields:
+  #Dynamics:
+  #  field_names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  physics_pg2:
+    field_names:
+    - ps
+    - landfrac
+    - ocnfrac
+    - VapWaterPath
+    - IceWaterPath
+    - LiqWaterPath
+    - RainWaterPath
+    - LongwaveCloudForcing
+    - ShortwaveCloudForcing
+output_control:
+  frequency: 1
+  frequency_units: nhours
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

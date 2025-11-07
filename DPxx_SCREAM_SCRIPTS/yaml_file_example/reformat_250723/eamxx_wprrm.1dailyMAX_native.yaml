@@ -1,0 +1,18 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1dMAX.pg2.h
+iotype: pnetcdf
+averaging_type: Max
+max_snapshots_per_file: 30
+#file_max_storage_type: one_month
+fields:
+  physics_pg2:
+    field_names:
+    - T_2m
+    - precip_total_surf_mass_flux
+output_control:
+  frequency: 1
+  frequency_units: ndays
+#  MPI Ranks in Filename: false
+restart:
+  force_new_file: true

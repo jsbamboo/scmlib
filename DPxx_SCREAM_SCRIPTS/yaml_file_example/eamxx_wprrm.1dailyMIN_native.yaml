@@ -1,0 +1,16 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.1dMIN.pg2.h
+#iotype: pnetcdf
+Averaging Type: Min
+Max Snapshots Per File: 8640 #30d x 24h x 12 (5min)
+Fields:
+  Physics PG2:
+    Field Names:
+    - T_2m
+output_control:
+  Frequency: 1
+  frequency_units: ndays
+#  MPI Ranks in Filename: false
+#Restart:
+#  force_new_file: true

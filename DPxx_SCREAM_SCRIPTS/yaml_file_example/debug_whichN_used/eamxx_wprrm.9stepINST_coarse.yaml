@@ -1,0 +1,29 @@
+%YAML 1.1
+---
+filename_prefix: eamxx_wprrm.9stepI.ne30.h
+#iotype: pnetcdf
+Averaging Type: Instant
+Max Snapshots Per File: 8640 #30d x 24h x 12 (5min)
+horiz_remap_file: /p/lustre2/zhang73/grids2/WP10ne32x32v1/map_WP10ne32x32v1pg2_to_ne30pg2.TRaave.20250430.nc
+Fields:
+  #Dynamics:
+  #  Field Names:
+  #  - ps_dyn
+  #  - dp3d_dyn
+  #  - w_int_dyn
+  #  IO Grid Name: Physics GLL
+  Physics PG2:
+    Field Names:
+    - diag_equiv_reflectivity
+    # COSP
+    - isccp_ctptau
+    - modis_ctptau
+    - misr_cthtau
+    - cosp_sunlit
+    - isccp_cldtot
+output_control:
+  Frequency: 9
+  frequency_units: nsteps
+#  MPI Ranks in Filename: false
+#Restart:
+#  force_new_file: true

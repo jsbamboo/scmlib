@@ -1,0 +1,12 @@
+%YAML 1.1
+---
+Averaging Type: Instant
+Max Snapshots Per File: 2400
+filename_prefix: ${CASE}.scream.1hI.remap1x1
+Fields:
+  Physics PG2:
+    Field Names:
+    - VapWaterPath
+output_control:
+  Frequency: 1
+  frequency_units: nhours
